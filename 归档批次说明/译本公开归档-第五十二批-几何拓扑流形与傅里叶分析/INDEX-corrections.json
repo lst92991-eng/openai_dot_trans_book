@@ -1,0 +1,18 @@
+[
+  {
+    "path": "数学/平面几何与拓扑/MIT-18.900-2023/中文译本/MIT-18.900-第09讲-初步计算-全译.pdf",
+    "sha256": "ccab12b036c825c02e21f0a9f48f197341712a3e0b680674e0a3f09f82ada035",
+    "previous_source": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/mit18_900s23_lec6.pdf#page=4",
+    "corrected_source": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/mit18_900s23_lec9.pdf",
+    "source_sha": "784c351a7f81e76965d253c04c51f0e6ae9b03ee9bda06c4a140bd43a1323979",
+    "pages": 6
+  },
+  {
+    "path": "数学/平面几何与拓扑/MIT-18.900-2023/中文译本/MIT 18.900 第22讲《非奇异曲线》逐页中译.pdf",
+    "sha256": "38ab15c56524574c5404f2e26d665ad356d4b39ee06c038de4f98ae9d500c706",
+    "previous_source": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/mit18_900s23_lec19.pdf#page=2",
+    "corrected_source": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/mit18_900s23_lec22.pdf",
+    "source_sha": "19f4d485b9f62bdc67df0331073786a460df85ade862b0eb686cb638e6598193",
+    "pages": 5
+  }
+]
