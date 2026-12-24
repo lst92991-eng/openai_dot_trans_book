@@ -1,0 +1,4 @@
+﻿译本,原件URL,原件页数（正文）,原件SHA256,核验
+ManipulaPy-机械臂建模与仿真-中文逐页译本.pdf,https://joss.theoj.org/papers/10.21105/joss.08490.pdf,5,bad59cccd48a5f8c117fd104a50918c2b0a4c7ee702791e3027c13b8687b64e1,Author workflow diagrams and simulated example retained; no source JOSS logo.
+PyProximal-可扩展凸优化-中文逐页译本.pdf,https://joss.theoj.org/papers/10.21105/joss.06326.pdf,5,fc3312c6d66dd6d745730b52397ba710087a757382d6ffee4ef6a093005dd638,Author API schematic matched; no source logo.
+MujocoROS2Control-MuJoCo与ROS2仿真-中文逐页译本.pdf,https://joss.theoj.org/papers/10.21105/joss.09140.pdf,8,54877e7ab985cf5f480a05f791b94e214d906a30f8be67fa4c4647e2441a97ae,"Author architecture diagram retained, third-party robot/model renders figs2–4 not reproduced, captions retained; source logo absent."
