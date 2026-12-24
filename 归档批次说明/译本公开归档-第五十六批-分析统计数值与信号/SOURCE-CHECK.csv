@@ -1,0 +1,21 @@
+﻿文件名,原PDF,原SHA256,原物理页,译物理页,核对说明
+Autorank_自动对分类器排名_中文译本.pdf,https://joss.theoj.org/papers/10.21105/joss.02173.pdf,e9fce92c71b12e15b8d0e9abc3004c8018075d18bf9e3f2ebeee494d051d4313,4,4,原版与译本页数一致
+Chapon《测度论与积分》（完整中文译本）.pdf,https://www.math.univ-toulouse.fr/~fchapon/files/teaching/math3-ana6_mesure.pdf,e1de517d0bcbb00dd8ed3d1eb04ecd398078eb5064dc29df780230c0fab4592d,66,66,原版与译本页数一致
+ExpFamilyPCA.jl 指数族主成分分析（完整中文译本）.pdf,https://joss.theoj.org/papers/10.21105/joss.07403.pdf,c8f8228f0adf36fcd0f4b3e5a9337085cb7061afa76eb2d8071f440bfd547bfe,7,7,原版与译本页数一致
+MIT《线积分与格林定理》完整中文译本（中文）.pdf,https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/d6349380d89ed53649ce233a070c3b3d_MIT18_04S18_greenstheorem.pdf,1fa7edae18c968293ed9e79ef8d9d4e313e302ac1364e670b7b92308e66bcea1,32,32,原版与译本页数一致
+MIT《脉冲幅度调制与正交幅度调制》第12章（17页中文译本）.pdf,https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap12.pdf,91b323abe7aafab30d71f0b163ac14838d734bd80e1d23e88368ed2644832b51,17,17,原版与译本页数一致；两处IEEE仅许可原版转载图表（原物理9、14页）已在译本明确省略并附来源链接，实页核对
+MIT习题95_通量与曲面的选取无关_中文译本.pdf,https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/c135480a190b0214277598fe20bd1f21_MIT18_02SC_pb_95_comb.pdf,1f0fce4ef335956dcc76542bf394f0c6b419eb9b7080a2f753c01df5bfa1dc18,2,2,原版与译本页数一致
+MIT分析II第22讲_切空间与微分形式_中文译本.pdf,https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/4e0740a6723c45b2e6704719b4dc5b00_lecture22.pdf,3dfe1550e927d9d7ef7b72cc233c64a73288f80670b05a8e3cb8df0bebad7e39,4,4,原版与译本页数一致
+MIT分析II第23讲_外微分与外形式的拉回_中文译本.pdf,https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/920765d55d65e49f4ced02766caa1544_lecture23.pdf,df5e1bdc2538b0f323a831c4962d828242ff3a5e594e5749b3c4b51431bc354c,6,6,原版与译本页数一致
+MIT分析II第24讲_微分形式积分换元与萨德定理_中文译本.pdf,https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/206cccfaa367f1035e850f2f42518c69_lecture24.pdf,e89699f50440f37cbe638e9927240e6a8b54ab036e999b1946e959690ff41894,5,5,原版与译本页数一致
+MIT分析II第25讲_庞加莱引理_中文译本.pdf,https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/a1e3b0b015ecfe1433e6a551044b1c32_lecture25.pdf,0fb20fc4c9fc2b2ac678193ccda8d0f2b7fe90ad71fde43532745778beaf6efa,4,4,原版与译本页数一致
+MIT多变量微积分_模拟考试4A解答_中文译本.pdf,https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/3286570023a551d06088b1f4ce317382_MIT18_02SC_prac4Asol.pdf,79428d49c50e9223a6c6ae308fc5de7f4c69faa6f99ee140a7aa14e3259d0d2b,3,3,原版与译本页数一致
+MIT多变量微积分_第12套习题解答_中文译本.pdf,https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/b2b48283719323b2d053890855d83616_MIT18_02SC_pset12sol.pdf,3e3d36860b1504d04c1d8e5c4198311c853650c47a69b14c9aee336343c0a7fe,3,3,原版与译本页数一致
+MIT多变量微积分_第4次正式考试解答_中文译本.pdf,https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/40f8e2ee50d708a3f0459c8eca5fb512_MIT18_02SC_exam4sol.pdf,fe5bdc3fc3488d560cc6908e36f65c63716c007dc8afe336a4f55bf4ad3d9cb3,2,3,原1页正文拆排为2页、原第2页许可对应译第3页；完整内容未新增原资料页
+MIT数值分析导论_第4套习题修订版_中文译本.pdf,https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2004/assignment4.pdf,ba8d8c0ad1e03777cdd16f995d8884eda039cbb0244b5c735054f0a9a7497098,1,1,原版与译本页数一致
+MIT数值分析导论_第5套习题_中文译本.pdf,https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2004/assignment5.pdf,0776c9a923d0214c7bf460d2a0050b520f105b7afd1159d776fb7c665231efb5,1,1,原版与译本页数一致
+MIT数值分析第7章_谱插值谱求导谱求积_逐页中文译本.pdf,https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/a71c63773ac6bd7b47fd70c44e51b1e2_MIT18_330S12_Chapter7.pdf,92b51333873494e905b3b2e9150fb7661395cbbab5db137be24b719cd5cf1a15,18,18,原版与译本页数一致
+NumbaCS：相干结构分析（完整中文译本）.pdf,https://joss.theoj.org/papers/10.21105/joss.07948.pdf,467f86d1cdfa230669e9633c8f81a2ec9bcd4af4bc9e324c8577e415fd80bbd9,7,7,原版与译本页数一致
+Python中随机森林预测的置信区间_中文译本.pdf,https://joss.theoj.org/papers/10.21105/joss.00124.pdf,238c65576e95adbc3f035c9272f994e6b4211c61b15979f16412d1c84c3d422f,4,4,原版与译本页数一致
+scikit-posthocs_两两多重比较检验_中文译本.pdf,https://joss.theoj.org/papers/10.21105/joss.01169.pdf,9677629d60c490dd227495683b1c00aa1dacc80d3bf859ed8ec1dbb1553c64f2,2,2,原版与译本页数一致
+tukey_hsd_精确的Tukey诚实显著差异检验_中文译本.pdf,https://joss.theoj.org/papers/10.21105/joss.04383.pdf,a37a9f87c6a4a894aa0857f0db37414d3762d8af9b97e1dccbaf369b627d323e,3,3,原版与译本页数一致
