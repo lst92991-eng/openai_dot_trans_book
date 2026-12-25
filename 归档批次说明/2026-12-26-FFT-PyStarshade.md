@@ -1,0 +1,3 @@
+# FFT 专项：PyStarshade
+
+Taaki 等, JOSS 10(111), 7917 (2025), [原文](https://joss.theoj.org/papers/10.21105/joss.07917)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。非官方中文改编，保留作者模拟图与ExoVista场景数据来源，JOSS商标未复制。原5/5物理页，源SHA61f7b9e5126f4c35d659e155399b69b724fcc2079cc775d460133dcfbe3fec1d。25参考文献，33唯一外链完全一致，33内部语义链接（原34，不逐框复制），零无效目标；实际编译及5页正文和1页导读目检，未进行真人审评。导读实际NumPy Bluestein与DFT差9.93e-16。译PDF SHA 23b539fcbe8130e0156794aa285c1235b589ad26b94cba191e4060df262ca31d、导读SHA 82af91cfa3716bf4757b0cf1d27ec6c37bd8cf578e64b672a48a7b284bf4a763。
