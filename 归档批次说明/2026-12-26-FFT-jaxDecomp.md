@@ -1,0 +1,3 @@
+# FFT 专项：jaxDecomp
+
+Wassim Kabalan 等，*jaxDecomp: JAX Library for 3D Domain Decomposition and Parallel FFTs*, JOSS 11(121), 8852, 2026. [原文](https://joss.theoj.org/papers/10.21105/joss.08852)；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，中文改编非官方译本。原书官方论文5页，源SHA 5df7b3b6eae401fe2e0a2e85eb9e85ea762fb86c99a706a8723f9d59153f217e。正文5/5页、4幅作者图、24/24原独特URI、9内部引用；实际编译和逐页目验，未进行真人审核。独立导读1页另计，NumPy 2×2 DFT 数值核对。正文 SHA 8e3cdf82534da6e569471dc5e963ed75a1ccaf840c361de336fcb5dfde8cb64c；导读 SHA 388aa182739dda4fc7d9ab448b99f39a7bae4e732ab61e7e65fb15863868f4ea。
