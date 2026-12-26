@@ -1,0 +1,3 @@
+# 复化 Kähler 类的 K 能量泛函
+Carlo Scarpa, Documenta Mathematica 31 (2026), 1055–1080. DOI https://doi.org/10.4171/DM/1090 。出版者页面 https://ems.press/journals/dm/articles/14299877 ，源PDF https://ems.press/content/serial-article-files/53961?nt=1 ，SHA256 4fa72686e427b86d363d2109a9d39eb6c50fca7d8330c50db73624b8f0b2db2d，© 2026 Deutsche Mathematiker-Vereinigung；CC BY4.0 https://creativecommons.org/licenses/by/4.0/ （2026-12-26核对）。变更为中文译文及逐原页排版，2页独立导读非原作者文本。26原页、29书目、237内部链接实际坐标根验、10书签、原每页独立URI全保留。前20验收像素完整不变，逐页模型/程序复核，无真人审校。
+独立读例说明相位符号及倒数、曲面变量替换、完成平方与Fredholm类比。源印若干局部式号与符号疑点、写法不改，不宣称否定文章主结论。
