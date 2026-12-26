@@ -1,0 +1,3 @@
+# 光滑整数与 de Bruijn 的近似 Λ
+Ofir Gorodetsky, Proceedings of the Royal Society of Edinburgh Section A: Mathematics 155 (2025), 792–820. DOI https://doi.org/10.1017/prm.2023.115 。原文出版社：https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh-section-a-mathematics/article/smooth-integers-and-de-bruijns-approximation-v/68FF9370894E1142B975BAC783DFF162 。原PDF SHA256 067e308423a1603614c23f337a86ba16d633012019882cbd861815e8bb41bac1。© The Author(s), 2023；CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （2026-12-26核对）。变更为中文译文和逐原页排版，另附6页独立导读。29原页，93编号公式、20文献；273实际内部链接坐标及52书签核验，原源272个链接与额外1译文可定位链接，源错指依可见文字恢复语义。Crossmark不复制，首面DOI增设。逐页模型/程序复核，无真人审校。
+独立导读包括整数计数、数值鞍点与局部原印公式疑点。文中RH和LI条件分开，未声称证明或证伪黎曼猜想；局部修补不宣称反驳主定理。原正文忠实保留，附导读说明源括号等明确修整。
