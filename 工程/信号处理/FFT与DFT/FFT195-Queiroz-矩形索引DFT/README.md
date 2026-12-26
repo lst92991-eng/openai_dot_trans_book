@@ -1,0 +1,3 @@
+# DFT 矩形索引系数快速计算
+Saulo Queiroz, João P. Vilela, Benjamin Koon Kei Ng, Chan-Tong Lam, Edmundo Monteiro, Fast Computation of the Discrete Fourier Transform Rectangular Index Coefficients, arXiv:2504.12551v2 (2025-05-03). https://arxiv.org/abs/2504.12551v2 ，该版本许可页指向 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （2026-12-26核对）。源PDF SHA256 2ae5652c0a6c71028b5b3e5f63183a072f5bb1152ced328c78055985b91b5459。中文翻译与重新排版，6页论文正文、1页arXiv原附图文件通知（并非正文，不复制或声称包含图），另2页独立导读。预印本，不宣称正式IEEE同行评议版本。
+61实际链接逐目标坐标、12书签及全部源URI核查，前4原稿像素与文本精确一致；逐页模型及程序复核，未作真人审校。独立数学算例揭示原式9、24等局部符号和归一化问题，正文原样保留，导读不是作者实验或勘误。云端重启后从私人Library实际回读，容器字节不同但实际像素、文字、导航同原验收；公开文件的SHA256取回读实际字节。
