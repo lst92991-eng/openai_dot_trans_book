@@ -1,0 +1,3 @@
+# 中心 Euler 乘积与 Chebyshev 偏差
+Arshay Sheth, Mathematical Proceedings of the Cambridge Philosophical Society 179 (2025), 331–349. DOI https://doi.org/10.1017/S0305004125000234，出版者 https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/euler-products-at-the-centre-and-applications-to-chebyshevs-bias/1DA1AFD9BE7EBCF9D5B49FE792E55E81，原PDF SHA256 234acc3588e199b41b5e2a0d7125a2f2645aa1d11a62208953b5a3e1cf3111ca。原刊 CC BY4.0 https://creativecommons.org/licenses/by/4.0/ （2026-12-26核对）。中文翻译及逐原页排版，3页导读为独立讲解和数值例。19原页，6编号公式、35双语参考、113实际内部链接及28书签根验，26外链，前16验收页像素不变。逐页模型及程序复核，不称真人审校。
+结果为GRH与所需Ramanujan–Petersson等假设下、排除有限对数测度集的条件性渐近，椭圆曲线部分另有BSD条件；并非RH证明。原文个别留数指数等局部疑点独立复算，正文忠实保留，不能由此否定主要结论。
