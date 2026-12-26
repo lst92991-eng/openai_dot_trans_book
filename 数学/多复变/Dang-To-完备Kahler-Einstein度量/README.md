@@ -1,0 +1,3 @@
+# 完备 Kähler–Einstein 度量的迭代构造
+Quang-Tuan Dang, Tat Dat Tô, Publ. RIMS Kyoto Univ. 62 (2026), 629–661. 原文 DOI https://doi.org/10.4171/PRIMS/62-4-1 。出版社 https://ems.press/journals/prims/articles/14300142 ，原PDF https://ems.press/content/serial-article-files/54506?nt=1 ，SHA256 62c2440754b38de06d6dc7b79eeba730b14af4fe0c4c580bf145c65887a00f04。© 2026 Research Institute for Mathematical Sciences, Kyoto University；CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （2026-12-26核对）。本作变更为中文翻译及A4逐原页排版；4页独立导读与校注不是作者原文或正式勘误。
+真实33原页，68参考文献，251原内链逐链接坐标核查、198原唯一URI保留、13书签。逐页模型与程序复核、双编、前稿及导航前后像素保真；未做人类审校。原印归一化、尖点和积分局部疑点独立列出，不静默改写，不宣称否定主定理。
